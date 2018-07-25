@@ -10,8 +10,8 @@
 	`Web3 = require('web3')`
 	`web3 = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));`
 	
-_ testing that the web3 instance is connected to the blockchain, this should return the 10 account addresses that were initialised by Ganache_
-	web3.eth.accounts
+ _testing that the web3 instance is connected to the blockchain, this should return the 10 account addresses that were initialised by Ganache_
+	`web3.eth.accounts`
 	
 
 3. Compile Contract Code
