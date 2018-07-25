@@ -1,7 +1,7 @@
 1. Create local blockchain with ganache (cmd)
  _generates functioning simulated blockchain with 10 accounts with ETH 100 each_
 
-	cmd 'node_modules/.bin/ganache-cli'
+	`cmd 'node_modules/.bin/ganache-cli'`
 	
 	
 2. Create new Web3 'client' (node inside the contract's repo)
