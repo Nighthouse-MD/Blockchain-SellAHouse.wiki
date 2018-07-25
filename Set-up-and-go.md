@@ -81,8 +81,9 @@ _testing connection to the blockchain, should return the 10 account addresses in
 
 
 ### Get balance of account with index 0
-_this shows the account paid gas for the creation of this contract instance_
-`> web3.eth.getBalance(web3.eth.accounts[6]).toNumber() => goes down from gas payments from creating the contract`
+_this shows the account that paid gas for the creation of this contract instance_
+
+`> web3.eth.getBalance(web3.eth.accounts[3]).toNumber() => goes down from gas payments from creating the contract`
 
 ### View a transaction
 `> web3.eth.getTransaction(THE_TRANSACTION_ADDRESS)`
