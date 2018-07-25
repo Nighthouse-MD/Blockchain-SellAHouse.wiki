@@ -5,7 +5,7 @@
 
 	`cmd 'node_modules/.bin/ganache-cli'`
 	
-**Now open another cmd window in the repo, ender node mode** `...\therepo\Blockchain-SellAHouse> node`
+**Now open another cmd window in the repo, enter node mode** `...\therepo\Blockchain-SellAHouse> node`
 
 2. Create new Web3 'client'
  _interacting with the blockchain_
