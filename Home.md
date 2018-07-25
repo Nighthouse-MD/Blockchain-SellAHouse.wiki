@@ -11,7 +11,7 @@
 	`web3 = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));`
 	
  _testing that the web3 instance is connected to the blockchain, this should return the 10 account addresses that were initialised by Ganache_
-	`web3.eth.accounts`
+        `web3.eth.accounts`
 	
 
 3. Compile Contract Code
