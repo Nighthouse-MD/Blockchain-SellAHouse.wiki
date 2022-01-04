@@ -1,5 +1,5 @@
 # Setting up
-***
+
 1. Create local blockchain with ganache (cmd)
  _generates functioning simulated blockchain with 10 accounts with ETH 100 each_
 
@@ -41,6 +41,7 @@ _testing connection to the blockchain, should return the 10 account addresses in
 
 
 
+***
 # Commands for creating and interacting with a contract instance
 
 ### Get account balance
@@ -92,6 +93,7 @@ _this shows the account that paid gas for the creation of this contract instance
 
 
 
+***
 
 # Tools used
 Remix: online Solidity compiler: Remix.ethereum.com
