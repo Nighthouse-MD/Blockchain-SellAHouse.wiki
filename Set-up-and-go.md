@@ -1,5 +1,5 @@
 # Setting up
-
+***
 1. Create local blockchain with ganache (cmd)
  _generates functioning simulated blockchain with 10 accounts with ETH 100 each_
 
