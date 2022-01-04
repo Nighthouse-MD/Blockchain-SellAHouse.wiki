@@ -27,12 +27,7 @@ For example:
 * A malicious REA or seller could still potentially create fake offers using another persons data to inflate the price artificially. This should be checked by regulatory instances, who are responsible for policing the system. In such a case, there would be at least the data of the wrongfully used offer and the person registered to have made it.
 * The general public needs to appreciate the value of the blockchain technology and more importantly gain trust in this system that is very new and revolutionary to the general public. This can be an issue when trying to convince potential buyers and sellers. A potential solution lies in the creation of a government issued seal of approval for the system, which would publicly advertise the system as being validated and regulated by the government.
 
-
-
-
-
-
-
+***
 
 NL
 
