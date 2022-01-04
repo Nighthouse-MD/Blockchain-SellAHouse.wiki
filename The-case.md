@@ -28,6 +28,12 @@ For example:
 * The general public needs to appreciate the value of the blockchain technology and more importantly gain trust in this system that is very new and revolutionary to the general public. This can be an issue when trying to convince potential buyers and sellers. A potential solution lies in the creation of a government issued seal of approval for the system, which would publicly advertise the system as being validated and regulated by the government.
 
 
+
+
+
+
+
+
 NL
 
 ### Het doel van de applicatie
