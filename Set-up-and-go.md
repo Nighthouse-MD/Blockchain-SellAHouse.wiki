@@ -42,7 +42,7 @@ _testing connection to the blockchain, should return the 10 account addresses in
 
 
 ***
-# Commands for creating and interacting with a contract instance
+# Commands for creating and interacting with the contract
 
 ### Get account balance
 `> web3.eth.getBalance(web3.eth.accounts[6]).toNumber() => goes down from gas payments`
